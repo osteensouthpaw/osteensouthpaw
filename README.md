@@ -2,9 +2,9 @@
 
 ### Java developer
 
-- 🔭 I'm currently working on **Full-stack production-ready job board application that connects job seekers with employers through advanced search and filtering**
+- 🔭 I'm currently working on **Service Desk application with Spring Modulith**
 
-- 🌱 I'm currently learning **Solving monolithic concerns with modularization**
+- 🌱 I'm currently learning **Solving monolithic concerns with modularization - using spring modulith**
 
 - 👯 I'm looking to collaborate on **Java and Spring boot**
 
